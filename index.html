@@ -14,7 +14,7 @@ h2{color:var(--y);margin:4px 0 12px}.grid{display:grid;grid-template-columns:1fr
 .btn.alt{background:#111;color:var(--y);border:2px solid var(--y)}
 input,select,textarea{width:100%;padding:14px;border-radius:14px;border:1px solid #555;background:#000;color:#fff;font-size:16px;margin:6px 0 12px}
 label{font-weight:800;color:#ffe600}section{display:none}section.on{display:block}
-nav{position:fixed;left:0;right:0;bottom:0;background:#000;border-top:2px solid var(--y);display:grid;grid-template-columns:repeat(4,1fr);z-index:9}
+nav{position:fixed;left:0;right:0;bottom:0;background:#000;border-top:2px solid var(--y);display:grid;grid-template-columns:repeat(5,1fr);z-index:9}
 nav button{background:none;border:0;color:#bbb;padding:10px 2px;font-weight:800;font-size:13px}nav button .ic{display:block;font-size:24px}nav button.on{color:var(--y);text-shadow:0 0 10px rgba(255,230,0,.8)}
 .row{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #333;padding:10px 0}.muted{color:#bbb}.big{font-size:28px;font-weight:900;color:var(--y)}
 iframe{width:100%;height:280px;border:0;border-radius:16px}.pin{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.pin button{padding:18px;font-size:22px;border-radius:16px;background:#111;color:var(--y);border:1px solid var(--y);font-weight:900}
@@ -76,6 +76,7 @@ iframe{width:100%;height:280px;border:0;border-radius:16px}.pin{display:grid;gri
 <button class="on" onclick="go(this,'inicio')"><span class="ic">🏠</span>Início</button>
 <button onclick="go(this,'servicos')"><span class="ic">🛡️</span>Serviços</button>
 <button onclick="go(this,'orcamento')"><span class="ic">📋</span>Orçamento</button>
+<button onclick="go(this,'contato')"><span class="ic">📍</span>Contato</button>
 <button onclick="go(this,'admin')"><span class="ic">🔐</span>Administração</button>
 </nav>
 <script>
